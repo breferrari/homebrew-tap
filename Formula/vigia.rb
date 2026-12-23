@@ -1,20 +1,20 @@
 class Vigia < Formula
   desc "A live diff monitor for the terminal, and a note wire to the coding agent in the pane beside it."
   homepage "https://github.com/breferrari/vigia#readme"
-  version "1.6.0"
+  version "1.7.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/breferrari/vigia/releases/download/v1.6.0/vigia-aarch64-apple-darwin.tar.xz"
-      sha256 "7e7633a7d764ac6276d0226e074a6de2e7061f67821483c1d85c12a5442560aa"
+      url "https://github.com/breferrari/vigia/releases/download/v1.7.0/vigia-aarch64-apple-darwin.tar.xz"
+      sha256 "6cc364a54046c5de3dbacf9a80e64778b4ba354bc08c2b701104bc7d284fc677"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/breferrari/vigia/releases/download/v1.6.0/vigia-x86_64-apple-darwin.tar.xz"
-      sha256 "4671dfa5a507e4e49dbc0a25a662d3a17b8657a88db06d50020ec4ff62613187"
+      url "https://github.com/breferrari/vigia/releases/download/v1.7.0/vigia-x86_64-apple-darwin.tar.xz"
+      sha256 "07019e02a614d1edb38caaa2c847fb1a14a70ba94faa287baec409d4e1fde4ee"
     end
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/breferrari/vigia/releases/download/v1.6.0/vigia-x86_64-unknown-linux-musl.tar.xz"
-    sha256 "46ddbe93b8baeb92be0a8b04993f055be763a92a11a4701a0bad71470dbfb466"
+    url "https://github.com/breferrari/vigia/releases/download/v1.7.0/vigia-x86_64-unknown-linux-musl.tar.xz"
+    sha256 "a7de1c3f865580ab6ab6be891488a3d6f9e1ece2b47a228d6bb5bdd099583843"
   end
   license "MIT"
 
